@@ -1,0 +1,8 @@
+[project]
+name = "keras3"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "keras>=3.16.0",
+    "tensorflow[and-cuda]>=2.22.1",
+]
