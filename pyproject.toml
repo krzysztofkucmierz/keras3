@@ -3,6 +3,11 @@ name = "keras3"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "importlib-resources>=7.1.0",
     "keras>=3.16.0",
+    "keras-hub>=0.34.1",
+    "tensorflow-datasets>=4.9.10",
     "tensorflow[and-cuda]>=2.22.1",
+    "tokenizers<1",
 ]

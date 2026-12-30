@@ -4,3 +4,6 @@ __pycache__/
 .ipynb_checkpoints/
 /datasets
 .mypy_cache/
+.keras/
+*.h5
+*.keras
