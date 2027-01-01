@@ -84,8 +84,6 @@ gpt2_lm.fit(train_ds, epochs=num_epochs, callbacks=[early_stopping])
 def save_model(model, name):
     model_path = Path(__file__).resolve().parent / name
     model_path.parent.mkdir(parents=True, exist_ok=True)
-    # Keras 3.16 includes tracked optimizer variables in save_weights(); skip
-    # the optimizer explicitly because this file is for inference only.
     keras.saving.save_weights(
         model,
         filepath=model_path,
